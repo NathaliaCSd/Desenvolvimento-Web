@@ -249,6 +249,11 @@ button {
 
 /*-- header area --*/
 
+.logo img {
+     width: 80px;
+     height: auto;
+}
+
 
 /*--------------------------------------------------------------------- top banner area ---------------------------------------------------------------------*/
 
@@ -274,16 +279,16 @@ button {
 
 .navigation.navbar-dark .navbar-nav .nav-link:focus,
 .navigation.navbar-dark .navbar-nav .nav-link:hover {
-     color: #fe0000;
-     border-bottom: #fe0000 solid 3px;
+     color: #88632e;
+     border-bottom: #88632e solid 3px;
 }
 
 .navigation.navbar-dark .navbar-nav .active>.nav-link,
 .navigation.navbar-dark .navbar-nav .nav-link.active,
 .navigation.navbar-dark .navbar-nav .nav-link.show,
 .navigation.navbar-dark .navbar-nav .show>.nav-link {
-     color: #fe0000;
-     border-bottom: #fe0000 solid 3px;
+     color: #88632e;
+     border-bottom: #88632e solid 3px;
 }
 
 .navbar-expand-md .navbar-nav {
@@ -312,7 +317,7 @@ button {
 }
 
 .banner .carousel-indicators .active {
-     background-color: #fe0000;
+     background-color: #88632e;
 }
 
 .booking_ocline {
@@ -325,7 +330,7 @@ button {
 .book_room {
      background-color: #000000c7;
      padding: 30px 35px;
-     border-left: #ff0909 solid 5px;
+     border-left: #cca772 solid 5px;
 }
 
 .book_room h1 {
@@ -367,7 +372,7 @@ button {
 }
 
 .book_btn {
-     background-color: #fe0000;
+     background-color: #88632e;
      max-width: 189px;
      width: 100%;
      margin: 0 auto;
@@ -381,7 +386,7 @@ button {
 
 .book_btn:hover {
      background-color: #fff;
-     color: #fe0000;
+     color: #88632e;
      transition: ease-in 0.5s;
 }
 
@@ -416,7 +421,7 @@ button {
 .titlepage h2::before {
      position: absolute;
      content: "";
-     background-color: #ff0909;
+     background-color: #cca772;
      width: 20px;
      height: 4px;
      transform: rotate(-36deg);
@@ -425,7 +430,7 @@ button {
 .titlepage h2::after {
      position: absolute;
      content: "";
-     background-color: #ff0909;
+     background-color: #cca772;
      width: 20px;
      height: 4px;
      transform: rotate(-36deg);
@@ -453,7 +458,7 @@ button {
 }
 
 .read_more:hover {
-     background: #fe0000;
+     background: #88632e;
      color: #fff;
      transition: ease-in all 0.5s;
 }
@@ -665,7 +670,7 @@ button {
 
 .blog .blog_box .blog_room span {
      font-size: 15px;
-     color: #ff0909;
+     color: #cca772;
      font-weight: bold;
      margin-bottom: 10px;
      display: block;
@@ -729,7 +734,7 @@ button {
 }
 
 .main_form .send_btn:hover {
-     background-color: #ff0909;
+     background-color: #cca772;
      transition: ease-in all 0.5s;
      color: #fff;
 }
@@ -754,7 +759,7 @@ button {
 /** footer **/
 
 .footer {
-     background: #0f1521;
+     background: #cca772;
      margin-top: 90px;
      padding-top: 60px;
      text-align: center;
@@ -767,7 +772,7 @@ button {
      text-align: left;
      color: #fff;
      margin-bottom: 15px;
-     border-bottom: #ff0909 solid 3px;
+     border-bottom: #dbc5a7 solid 3px;
      padding-bottom: 3px;
      display: table;
 }
@@ -795,7 +800,7 @@ ul.link_menu li {
 }
 
 ul.link_menu li.active a {
-     color: #ff0909;
+     color: #cca772;
 }
 
 ul.link_menu li a {
@@ -807,7 +812,7 @@ ul.link_menu li a {
 }
 
 ul.link_menu li a:hover {
-     color: #ff0909;
+     color: #cca772;
 }
 
 .bottom_form {
@@ -845,7 +850,7 @@ ul.link_menu li a:hover {
      font-size: 17px;
      transition: ease-in all 0.5s;
      background-color: #fff;
-     color: #ff0909;
+     color: #cca772;
      padding: 8px 0px;
      max-width: 147px;
      width: 100%;
@@ -855,7 +860,7 @@ ul.link_menu li a:hover {
 }
 
 .sub_btn:hover {
-     background-color: #ff0909;
+     background-color: #cca772;
      transition: ease-in all 0.5s;
      color: #fff;
 }
@@ -882,14 +887,14 @@ ul.social_icon li a {
 }
 
 ul.social_icon li a:hover {
-     color: #ff0909;
+     color: #cca772;
 }
 
 .copyright {
      margin-top: 60px;
      padding-bottom: 20px;
      background-color: #fff;
-     border: #ff0909 solid 3px;
+     border: #cca772 solid 3px;
      border-right: inherit;
      border-left: inherit;
 }
@@ -909,7 +914,19 @@ ul.social_icon li a:hover {
 }
 
 .copyright a:hover {
-     color: #ff0909;
+     color: #cca772;
+}
+
+/* Uniform card image size */
+.card-explore__img,
+.card-explore__img img {
+     width: 100% !important;
+     height: 250px !important;
+}
+
+.card-explore__img img {
+     object-fit: cover;
+     display: block;
 }
 
 
@@ -918,7 +935,7 @@ ul.social_icon li a:hover {
 
 /**  inner page css **/
 .back_re {
-     background-color: #0f1521;
+     background-color: #cca772;
 }
 .back_re .title {
      text-align: center;
